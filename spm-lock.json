@@ -1,0 +1,11 @@
+{
+  "lockfileVersion": 1,
+  "packages": {
+    "animestry@1.0.0": {
+      "name": "animestry",
+      "version": "1.0.0",
+      "integrity": "b2b73fae80c3e852c482388da83e6b9ec7bef9db01d7101d613ed8f18f4c840a",
+      "resolved": "https://github.com/agent-spm-registry/animestry/releases/download/v1.0.0/animestry-1.0.0.tgz"
+    }
+  }
+}
